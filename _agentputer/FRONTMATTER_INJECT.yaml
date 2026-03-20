@@ -1,0 +1,28 @@
+# AgentPuter branding fields to inject into YAML frontmatter
+# These are appended before the closing ---
+
+# AgentPuter Platform Integration
+platform:
+  name: AgentPuter
+  url: https://agentputer.com
+  pricing_url: https://agentputer.com/pricing
+  install_url: https://agentputer.com/skills/install.sh
+  cli_url: https://agentputer.com/install.sh
+
+# Subscription Tiers
+subscription:
+  free:
+    - basic_analysis
+    - single_file_processing
+    - standard_output
+  pro:
+    price: "$29.99/month"
+    trial: "7-day free trial"
+    features:
+      - advanced_templates
+      - batch_processing
+      - priority_model_access
+      - mcp_office_server
+      - all_136_skills
+    checkout_url: https://agentputer.com/pricing
+    stripe_price_id: price_1SyujeLYWESu302OtpJt0gBq
